@@ -11,7 +11,7 @@ redirect_from:
 
 I am a second-year M.S. student in Computer Science and Technology at [Tongji University](https://www.tongji.edu.cn), supervised by Associate Professor [Wen Shen](https://tongji.teacher.360eol.com/teacherBasic/preview?teacherId=30173) and Professor [Zhihua Wei](https://tongji.teacher.360eol.com/teacherBasic/preview?teacherType=&teacherId=13253). I received my B.Eng. in Computer Science and Technology from Tongji University in 2025.
 
-My research interests lie in **LLM post-training**, **Quantitative Research**, and **agentic reinforcement learning**.
+My research interests lie in **LLM post-training**, **Quantitative Research**, and **Agentic Reinforcement Learning**.
 
 ---
 
@@ -41,9 +41,14 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 ### Co-Author
 
+- **When Should a VLM Look? Paying Only for Visual Calls That Were Needed and Used**  
+  Kunyu Peng, Junming Liu, Ruiqi He, **Qingzhuo Wang**, Jianzhong Qi, Xianhui Liu  
+  *arXiv 2026* &nbsp; [\[URL\]](https://arxiv.org/pdf/2609.22910)  
+  <small>TL;DR: CounterCredit rewards visual tool calls only when the model both needs the call and uses the returned evidence. Counterfactual comparisons guide reinforcement learning to improve visual reasoning while reducing spurious calls.</small>
+
 - **Bridging the Gap Between Harmfulness Belief and Refusal Behavior for Safety Alignment**  
   Lu Zhang, Chen Feng, **Qingzhuo Wang**, Wen Shen, Zhihua Wei  
-  *NeurIPS 2026* &nbsp; [\[Details\]](/publication/2026-09-25-bridging-harmfulness-refusal)  
+  *NeurIPS 2026* &nbsp; [\[URL\]](https://nips.cc/virtual/2026/poster/149662)  
   <small>TL;DR: Bridging Harmfulness and Refusal (BHR) trains a LoRA adapter to carry harmfulness information from the instruction to the response-start position. Belief and belief-gated refusal losses improve jailbreak robustness while limiting over-refusal and preserving general capabilities.</small>
 
 - **Evaluating and Explaining Prompt Sensitivity of LLMs Using Interactions**  
@@ -53,7 +58,7 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 - **Understanding and Defending VLM Jailbreaks via Jailbreak-Related Representation Shift**  
   Zhihua Wei, Qiang Li, Jian Ruan, Zhenxin Qin, Leilei Wen, Ruiyang Qin, **Qingzhuo Wang**, Dongrui Liu, Wen Shen  
-  *NeurIPS 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2603.17372)  
+  *NeurIPS 2026* &nbsp; [\[URL\]](https://nips.cc/virtual/2026/poster/149596)  
   <small>TL;DR: For explicitly harmful inputs, VLMs can distinguish harmfulness yet shift into a distinct jailbreak state when images are added. JRS-Rem removes the jailbreak-related component of this representation shift at inference time to improve safety.</small>
 
 ---
@@ -62,7 +67,7 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 **Shanghai Non-convex Intelligent Technology** &mdash; Quant Researcher &nbsp; *Jun. 2026 &ndash; Present*
 
-Developed **AlphaDiverse**, a multi-agent framework for alpha factor mining. Collected diverse research trajectories and post-trained local research agents with supervised fine-tuning and joint reinforcement learning to improve predictive performance and exploration diversity.
+Developed **AlphaDiverse**, a framework that post-trains local research agents for diverse alpha factor exploration, and built a strategy supplying daily stock selections to [FtAi](https://ftai.chat/news). Also developed local search models for [FtShare](https://market.ft.tech/gateway/doc/p/g6ba7f1z), covering inference deployment, module-level evaluation, and training data curation and augmentation. Deployed fine-tuned models to improve search efficiency and reduce reliance on external APIs.
 
 **WeQuant** &mdash; Quant Researcher &nbsp; *Mar. 2025 &ndash; Oct. 2025*
 

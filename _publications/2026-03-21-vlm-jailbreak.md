@@ -6,7 +6,7 @@ permalink: /publication/2026-03-21-vlm-jailbreak
 excerpt: 'For explicitly harmful inputs, VLMs can distinguish harmfulness yet shift into a distinct jailbreak state when images are added. JRS-Rem removes the jailbreak-related component of this representation shift at inference time to improve safety.'
 date: 2026-03-21
 venue: 'NeurIPS 2026'
-paperurl: 'https://arxiv.org/abs/2603.17372'
+paperurl: 'https://nips.cc/virtual/2026/poster/149596'
 citation: 'Zhihua Wei, Qiang Li, Jian Ruan, Zhenxin Qin, Leilei Wen, Ruiyang Qin, Qingzhuo Wang, Dongrui Liu, Wen Shen. (2026). &quot;Understanding and Defending VLM Jailbreaks via Jailbreak-Related Representation Shift.&quot; <i>NeurIPS 2026</i>.'
 ---
 
