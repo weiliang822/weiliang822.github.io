@@ -43,7 +43,7 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 - **When Should a VLM Look? Paying Only for Visual Calls That Were Needed and Used**  
   Kunyu Peng, Junming Liu, Ruiqi He, **Qingzhuo Wang**, Jianzhong Qi, Xianhui Liu  
-  *arXiv 2026* &nbsp; [\[URL\]](https://arxiv.org/pdf/2609.22910)  
+  *ICLR 2027* &nbsp; [\[URL\]](https://arxiv.org/pdf/2609.22910)  
   <small>TL;DR: CounterCredit rewards visual tool calls only when the model both needs the call and uses the returned evidence. Counterfactual comparisons guide reinforcement learning to improve visual reasoning while reducing spurious calls.</small>
 
 - **Bridging the Gap Between Harmfulness Belief and Refusal Behavior for Safety Alignment**  
