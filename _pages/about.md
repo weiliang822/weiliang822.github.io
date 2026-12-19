@@ -21,12 +21,12 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 - **AlphaDiverse: Post-Training Local Quantitative Research Agents for Diverse Exploration in Alpha Factor Mining** <small>(Work done during an internship at Shanghai Non-convex Intelligent Technology.)</small>  
   **Qingzhuo Wang**, Zikun Wei, Zhihua Wei, Wen Shen  
-  *arXiv 2026* &nbsp; [\[URL\]](https://github.com/FTShare-Lab/AlphaDiverse)  
+  *arXiv 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2609.29014) &nbsp;<a href="https://github.com/FTShare-Lab/AlphaDiverse" aria-label="AlphaDiverse on GitHub" title="AlphaDiverse on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a><br>
   <small>TL;DR: AlphaDiverse post-trains local Planner and Realizer agents with diverse research traces, supervised fine-tuning, and joint GRPO. Across four Chinese stock universes, it combines competitive prediction with broader exploration in alpha factor mining.</small>
 
 - **Authorization Closure Graph: Minimal Repair for LLM Agents with Evolving User Instructions**  
   **Qingzhuo Wang**, CaiYi Wang, Jinglu Meng, Ruiyang Qin, Kunyu Peng, Zhihua Wei, Wen Shen  
-  *arXiv 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2609.32428)  
+  *arXiv 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2609.32428) &nbsp;<a href="https://github.com/weiliang822/ACG" aria-label="ACG on GitHub" title="ACG on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a><br>
   <small>TL;DR: Authorization Closure Graph (ACG) tracks authorization dependencies as user instructions evolve, preserving valid permissions and identifying the minimal evidence or authority needed to proceed. Across three LLMs and two tasks, it improves action safety and task success.</small>
 
 - **A Unified Approach to Interpreting Knowledge Distillation for Large Language Models via Interactions**  
@@ -36,7 +36,7 @@ My research interests lie in **LLM post-training**, **Quantitative Research**, a
 
 - **Multilingual Safety Alignment via Self-Distillation**  
   Ruiyang Qin\*, **Qingzhuo Wang**\*, Dongrui Liu, Qiang Li, Zhihua Wei, Wen Shen  
-  *NeurIPS 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2605.02971)  
+  *NeurIPS 2026* &nbsp; [\[URL\]](https://arxiv.org/abs/2605.02971) &nbsp;<a href="https://github.com/weiliang822/MSD" aria-label="MSD on GitHub" title="MSD on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a><br>
   <small>TL;DR: Multilingual Self-Distillation (MSD) transfers safety from high-resource to low-resource languages using multilingual queries without external response data. It supports on-policy and off-policy training, with Dual-Perspective Safety Weighting (DPSW) emphasizing safety-critical tokens.</small>
 
 ### Co-Author
